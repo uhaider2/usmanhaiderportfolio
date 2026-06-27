@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muhammad Usman Haider | Portfolio</title>
+    <style>
+        :root {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
+            --accent: #38bdf8;
+            --border: #334155;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.6;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            border-bottom: 2px solid var(--border);
+            padding-bottom: 30px;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            color: var(--text-main);
+            letter-spacing: 1px;
+            margin-bottom: 10px;
+        }
+
+        header h2 {
+            font-size: 1.2rem;
+            color: var(--accent);
+            font-weight: 500;
+            margin-bottom: 15px;
+        }
+
+        .contact-info {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        .contact-info a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+
+        .contact-info a:hover {
+            text-decoration: underline;
+        }
+
+        section {
+            margin-bottom: 40px;
+        }
+
+        section h3 {
+            font-size: 1.4rem;
+            color: var(--accent);
+            border-left: 4px solid var(--accent);
+            padding-left: 10px;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .profile-text {
+            color: var(--text-muted);
+            font-size: 1.05rem;
+            text-align: justify;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+        }
+
+        .skill-card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border);
+            padding: 15px;
+            border-radius: 6px;
+        }
+
+        .skill-card h4 {
+            color: var(--text-main);
+            margin-bottom: 8px;
+            font-size: 1.1rem;
+        }
+
+        .skill-card p {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+
+        .project-card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border);
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+
+        .project-card h4 {
+            color: var(--text-main);
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+        }
+
+        .project-details {
+            margin-left: 15px;
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        .project-details li {
+            margin-bottom: 5px;
+        }
+
+        .edu-item {
+            display: flex;
+            justify-content: space-between;
+            background-color: var(--card-bg);
+            border: 1px solid var(--border);
+            padding: 15px;
+            border-radius: 6px;
+            margin-bottom: 12px;
+        }
+
+        .edu-info h4 {
+            color: var(--text-main);
+            font-size: 1.1rem;
+        }
+
+        .edu-info p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        .edu-year {
+            color: var(--accent);
+            font-weight: bold;
+            font-size: 0.95rem;
+        }
+
+        .lang-list {
+            display: flex;
+            gap: 20px;
+            color: var(--text-muted);
+            font-size: 1rem;
+        }
+
+        .lang-item strong {
+            color: var(--text-main);
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            padding-top: 20px;
+            border-top: 1px solid var(--border);
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 600px) {
+            .edu-item {
+                flex-direction: column;
+                gap: 5px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- HEADER SECTION -->
+        <header>
+            <h1>MUHAMMAD USMAN HAIDER</h1>
+            <h2>Cybersecurity & Networking Professional</h2>
+            <div class="contact-info">
+                <span>📍 Delhi Gate, Multan, Pakistan</span>
+                <span>|</span>
+                <span>✉️ <a href="mailto:musmanhaidor9304@gmail.com">musmanhaidor9304@gmail.com</a></span>
+                <span>|</span>
+                <span>📞 0313-6219304</span>
+                <span>|</span>
+                <span>🔗 <a href="https://www.linkedin.com/in/muha-inmaod..som-haider-bo17b5374" target="_blank">LinkedIn</a></span>
+            </div>
+        </header>
+
+        <!-- PROFILE SECTION -->
+        <section>
+            <h3>Professional Profile</h3>
+            <p class="profile-text">
+                Possessing a robust foundation in Information Technology, I bring a fervent passion for continuous learning and a comprehensive suite of technical skills in Networking and Cybersecurity. Proven capability to analyze network vulnerabilities, implement robust security measures, and configure secure enterprise architectures through hands-on lab environments and technical projects. Committed to driving positive outcomes, protecting digital assets, and advancing enterprise technological solutions.
+            </p>
+        </section>
+
+        <!-- SKILLS SECTION -->
+        <section>
+            <h3>Technical Skills</h3>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <h4>Networking & Protocols</h4>
+                    <p>TCP/IP & OSI Model, Routing & Switching, VLANs, Site-to-Site VPN</p>
+                </div>
+                <div class="skill-card">
+                    <h4>Cybersecurity & Defenses</h4>
+                    <p>Network Security & Cryptography, Firewalls & IDS/IPS, Access Control Lists (ACLs), Threat Assessment</p>
+                </div>
+                <div class="skill-card">
+                    <h4>Operating Systems & Admin</h4>
+                    <p>Linux/Unix Administration, Kali Linux</p>
+                </div>
+                <div class="skill-card">
+                    <h4>Programming & Automation</h4>
+                    <p>Python (Developing Security Scripts & Robust Solutions)</p>
+                </div>
+                <div class="skill-card">
+                    <h4>Tools & Frameworks</h4>
+                    <p>Metasploit, Vulnerability Assessment Tools</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS SECTION -->
+        <section>
+            <h3>Technical Projects</h3>
+            
+            <div class="project-card">
+                <h4>1. Network Security Assessment and Penetration Test</h4>
+                <ul class="project-details">
+                    <li><strong>Objective:</strong> Conducted a comprehensive vulnerability scan and penetration test on a simulated corporate network environment.</li>
+                    <li><strong>Actions:</strong> Identified critical network misconfigurations and unpatched software using specialized tools including Kali Linux and Metasploit.</li>
+                    <li><strong>Outcome:</strong> Developed an industry-standard remediation report detailing clear, actionable recommendations to strengthen the network perimeter.</li>
+                </ul>
+            </div>
+
+            <div class="project-card">
+                <h4>2. Secure Enterprise Network Design</h4>
+                <ul class="project-details">
+                    <li><strong>Objective:</strong> Designed and implemented a resilient, segmented, and secure network architecture.</li>
+                    <li><strong>Actions:</strong> Utilized Virtual LANs (VLANs) for network segmentation, and configured stateful firewall rules alongside robust Access Control Lists (ACLs) to enforce organizational security policies.</li>
+                    <li><strong>Outcome:</strong> Successfully configured a secure Site-to-Site Virtual Private Network (VPN) to ensure encrypted, secure remote access.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- EDUCATION SECTION -->
+        <section>
+            <h3>Education</h3>
+            
+            <div class="edu-item">
+                <div class="edu-info">
+                    <h4>Bachelor of Science in Information Technology (BS IT)</h4>
+                    <p>University of Northern Punjab, Multan (Continued, 8th Semester)</p>
+                </div>
+                <div class="edu-year">2022 – 2026</div>
+            </div>
+
+            <div class="edu-item">
+                <div class="edu-info">
+                    <h4>Intermediate</h4>
+                    <p>Punjab Group of Colleges, Multan</p>
+                </div>
+                <div class="edu-year">2022</div>
+            </div>
+
+            <div class="edu-item">
+                <div class="edu-info">
+                    <h4>Matriculation</h4>
+                    <p>Muslim Higher Secondary School, Multan</p>
+                </div>
+                <div class="edu-year">2019</div>
+            </div>
+        </section>
+
+        <!-- LANGUAGES SECTION -->
+        <section>
+            <h3>Languages</h3>
+            <div class="lang-list">
+                <div class="lang-item"><strong>English</strong> (Fluent)</div>
+                <div class="lang-item"><strong>Arabic</strong></div>
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer>
+            <p>&copy; 2026 Muhammad Usman Haider. All Rights Reserved.</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
